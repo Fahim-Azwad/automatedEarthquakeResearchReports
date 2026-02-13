@@ -3,5 +3,7 @@ __pycache__/
 data/
 reports/
 .env
-.env.examplelearningUsingExample/
+.env.example
+learningUsingExample/
 .DS_Store
+PROJECT_BRIEF.md
